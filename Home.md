@@ -17,7 +17,7 @@ https://wgld.org/sitemap.html <br>
 
 ## コード3：message
 友人の誕生日をお祝いするメッセージを製作しました．<br>
-紙テープが降っている表現を頑張って製作しました．<br>
+紙テープが舞っている表現を頑張って製作しました．<br>
 ![messageのサンプル画像](https://yukiyamamoto-source.github.io/webgl/message/message_サンプル.PNG)
 
 ## コード4：simu_js
